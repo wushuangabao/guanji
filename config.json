@@ -1,0 +1,7 @@
+{
+  "image_path": "curtain.png",
+  "shutdown_command": "shutdown /s /t 0",
+  "animation_speed": 5,
+  "dry_run": false,
+  "trigger_threshold": 0.8
+}
